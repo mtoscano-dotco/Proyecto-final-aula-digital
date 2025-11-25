@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Aula Digital — Plataforma de Cursos</title>
+
+    <!-- Tipografía -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- NAV -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <img src="img/educacion-virtual.png" alt="logo" class="brand-logo">
+                <span class="brand-title">Aula Digital</span>
+            </div>
+
+            <nav class="main-nav">
+                <a href="#home">Inicio</a>
+                <a href="#cursos">Cursos</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+            <div class="actions">
+                <button class="btn btn-outline">Iniciar Sesión</button>
+                <button class="btn btn-primary">Inscribirme</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <!-- uso la imagen subida como textura en hero -->
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Aprende habilidades digitales con proyectos reales</h1>
+            <p class="lead">Cursos cortos, prácticos y diseñados para que desarrolles un portafolio real.</p>
+            <div class="hero-cta">
+                <a href="#cursos" class="btn btn-cta">Ver cursos</a>
+                <a href="#registro" class="btn btn-ghost">Prueba gratuita</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: Cursos (cards con badges) -->
+    <section id="cursos" class="section section--white">
+        <div class="container">
+            <h2 class="section-title">Cursos Destacados</h2>
+
+            <div class="cards-grid">
+                <article class="card">
+                    <div class="card-media">
+                        <img src="img/html.jpg" alt="HTML Básico">
+                        <span class="badge">NUEVO</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>HTML & Semántica</h3>
+                        <p>Aprende a estructurar páginas accesibles y semánticas desde el inicio.</p>
+                        <div class="card-foot">
+                            <small>Duración: 4 semanas</small>
+                            <button class="btn btn-sm" data-course="HTML & Semántica">Inscribirme</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-media">
+                        <img src="img/css.png" alt="CSS Avanzado">
+                        <span class="badge badge--accent">POPULAR</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>CSS moderno</h3>
+                        <p>Diseños responsivos, Flexbox, Grid y prácticas profesionales.</p>
+                        <div class="card-foot">
+                            <small>Duración: 6 semanas</small>
+                            <button class="btn btn-sm" data-course="CSS moderno">Inscribirme</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-media">
+                        <img src="img/js.jpg" alt="JavaScript">
+                        <span class="badge badge--dark">EDICIÓN</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>JavaScript Interactivo</h3>
+                        <p>Dom, eventos, API simples y pequeños proyectos que funcionan.</p>
+                        <div class="card-foot">
+                            <small>Duración: 8 semanas</small>
+                            <button class="btn btn-sm" data-course="JavaScript Interactivo">Inscribirme</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: Beneficios -->
+    <section id="beneficios" class="section section--soft">
+        <div class="container">
+            <h2 class="section-title">Por qué aprender con nosotros</h2>
+            <div class="features">
+                <div class="feature">
+                    <h4>Aprendizaje práctico</h4>
+                    <p>Proyectos reales y retroalimentación.</p>
+                </div>
+                <div class="feature">
+                    <h4>Mentores expertos</h4>
+                    <p>Soporte durante todo el curso.</p>
+                </div>
+                <div class="feature">
+                    <h4>Publica tu portafolio</h4>
+                    <p>Al finalizar tendrás proyectos listos para mostrar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: Registro / Contacto -->
+    <section id="registro" class="section section--white">
+        <div class="container form-wrap">
+            <div class="form-panel">
+                <h2>Regístrate en un curso</h2>
+                <form id="formRegistro" class="form">
+                    <label for="nombre">Nombre completo</label>
+                    <input id="nombre" type="text" placeholder="Tu nombre" required>
+
+                    <label for="email">Correo</label>
+                    <input id="email" type="email" placeholder="tu@correo.com" required>
+
+                    <label for="curso">Curso</label>
+                    <select id="curso">
+                        <option>HTML & Semántica</option>
+                        <option>CSS moderno</option>
+                        <option>JavaScript Interactivo</option>
+                    </select>
+
+                    <label>
+                        <input id="suscribir" type="checkbox"> Quiero recibir noticias y descuentos
+                    </label>
+
+                    <button type="submit" class="btn btn-primary">Enviar inscripción</button>
+                </form>
+                <p id="msgForm" class="form-message" aria-live="polite"></p>
+            </div>
+
+            <aside class="aside-panel">
+                <h3>Próxima sesión</h3>
+                <p>Webinar gratuito: "Construye tu primera web" — 05/12/2025</p>
+                <button id="btnJoin" class="btn btn-ghost">Recordar</button>
+            </aside>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>© 2025 Aula Digital</div>
+            <div>Contacto: hola@auladigital.edu</div>
+            <div>Diseño y desarrollo educativo</div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
